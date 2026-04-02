@@ -1,4 +1,4 @@
-# TrandsTracker
+# TrendsTracker
 
 # Political News Trend Analysis Pipeline
 
