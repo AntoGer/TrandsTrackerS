@@ -101,6 +101,11 @@ The pipeline begins with raw CSV data flowing into `processor.py` for NER and em
 
 This pipeline was designed for thesis research on media bias and narrative framing in political coverage. It enables tracking how different news sources frame the same events over time, identifying emerging political narratives before they enter mainstream discourse, quantifying sentiment divergence between partisan media ecosystems, and analyzing the lifecycle of political controversies from emergence through peak to decay.
 
+## Thesis
+
+This project includes my master's thesis documenting the research methodology and findings.  
+📄 [master's thesis.pdf](./master's%20thesis.pdf)
+
 ## Future Enhancements
 
 - Real-time news ingestion via RSS and API feeds
